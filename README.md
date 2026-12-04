@@ -2,7 +2,7 @@
 
 | Termin oddania (bez przedłużania) | Waga projektu | Technologia | 
 | ----- | ----- | ----- | 
-| 22.01.2027  23:00 | 50% | ASP.NET Core MVC (.NET 8 / .NET 9 / .NET 10) | 
+| 21.01.2027  23:00 | 50% | ASP.NET Core MVC (.NET 8 / .NET 9 / .NET 10) | 
 
 ## Wprowadzenie i struktura zadania
 
@@ -104,9 +104,9 @@ Warstwę prezentacji należy przygotować z wykorzystaniem silnika **Razor** (`.
 
    * Punkty za poszczególne elementy projektu (modele, kontrolery, widoki) są przyznawane **wyłącznie po pozytywnej weryfikacji** danego fragmentu podczas obrony – brak umiejętności wyjaśnienia sposobu działania przedstawionego kodu skutkuje nieuznaniem danej części.
 
-2. **Repozytorium kodu:** Projekt należy umieścić w repozytorium Git (np. GitHub / GitLab). Historia commitów powinna odzwierciedlać stopniowy postęp prac nad aplikacją.
+2. **Repozytorium kodu:** Projekt należy umieścić w repozytorium GitHub, wskazane na classroom50.org. Historia commitów powinna odzwierciedlać stopniowy postęp prac nad aplikacją.
 
-3. **Dane testowe (Seeding):** Baza danych powinna być automatycznie inicjalizowana przykładowymi danymi przy pierwszym uruchomieniu aplikacji (w tym kontami testowymi z różnymi rolami, np. `admin@test.pl` / `user@test.pl`, wraz z podaniem haseł w pliku `README.md`).
+3. **Dane testowe (Seeding):** Baza danych powinna być automatycznie inicjalizowana przykładowymi danymi przy pierwszym uruchomieniu aplikacji (w tym kontami testowymi z różnymi rolami, np. `admin@test.pl` / `user@test.pl`).
 
 4. **Dokumentacja (`README.md`):** W głównym katalogu projektu musi znajdować się plik `README.md` zawierający:
 
